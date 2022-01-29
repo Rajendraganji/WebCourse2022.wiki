@@ -7,8 +7,9 @@ Here, I have learned the following:
 2) I learned about the Github desktop
 3) I learned how to create repositories and folders in them.
 4) I did also learn how to create a branch and make a pull request.
+5) I learned how to make commits and rasing pull request
 
-Following are some screenshots
+Following are some of the screenshots
 
 ![](https://github.com/Rajendraganji/WebCourse2022/blob/main/WebPart/ICP1/Images/WhatsApp%20Image%202022-01-28%20at%209.13.15%20PM%20(1).jpeg)
 
