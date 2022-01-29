@@ -10,3 +10,4 @@ Following are some screenshots
 
 ![](https://github.com/Rajendraganji/WebCourse2022/blob/main/WebPart/ICP1/WhatsApp%20Image%202022-01-28%20at%209.13.15%20PM%20(1).jpeg)Welcome to the WebCourse2022 wiki!
 
+![](https://github.com/Rajendraganji/WebCourse2022/blob/main/WebPart/ICP1/WhatsApp%20Image%202022-01-28%20at%209.13.15%20PM.jpeg)
